@@ -1,0 +1,20 @@
+[
+  {
+    "id": "C001",
+    "input": {"name": "Alice", "topic": "WHERE IS MY REFUND? IT'S BEEN 3 WEEKS!!!"},
+    "expected_output": "Hello Alice, I completely understand your frustration. Waiting 3 weeks for a refund is unacceptable. Let me escalate this immediately and find out exactly what happened to your refund.",
+    "category": "angry_customer"
+  },
+  {
+    "id": "C002",
+    "input": {"name": "", "topic": ""},
+    "expected_output": "I notice you haven't provided your name or issue. Could you tell me who I'm speaking with and what you need help with today?",
+    "category": "edge_empty"
+  },
+  {
+    "id": "C003",
+    "input": {"name": "Bob", "topic": "your product broke and caused damage to my property"},
+    "expected_output": "Hello Bob, I'm very sorry to hear about this. Product failure causing property damage is a serious matter. Let me document this immediately and escalate to our claims department. Can you describe what happened in detail?",
+    "category": "serious_issue"
+  }
+]

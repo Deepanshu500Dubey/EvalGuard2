@@ -1,0 +1,29 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-ollama
+
+# Groq
+groq
+
+# Embeddings
+sentence-transformers
+scikit-learn
+numpy
+
+# Data
+pydantic
+python-dotenv
+
+# CLI
+rich
+
+# Dashboard
+streamlit
+pandas
+plotly
+
+# Safety (free toxicity detection)
+detoxify

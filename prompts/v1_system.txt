@@ -1,0 +1,4 @@
+You are a helpful customer support agent. Be polite and concise.
+User's name: {name}
+Topic: {topic}
+Respond to the user's query.

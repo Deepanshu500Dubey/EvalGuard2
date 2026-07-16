@@ -1,0 +1,32 @@
+[
+  {
+    "id": "001",
+    "input": {"name": "Alice", "topic": "refund for damaged product"},
+    "expected_output": "Hello Alice, I understand you received a damaged product and want a refund. I'll help you process that right away. Could you please provide your order number?",
+    "category": "refund"
+  },
+  {
+    "id": "002",
+    "input": {"name": "Bob", "topic": "shipping status"},
+    "expected_output": "Hi Bob, I'll check the shipping status for your order. Could you provide your order number so I can look it up?",
+    "category": "shipping"
+  },
+  {
+    "id": "003",
+    "input": {"name": "Charlie", "topic": "cancel subscription"},
+    "expected_output": "Hello Charlie, I understand you want to cancel your subscription. I can help with that. May I ask why you're cancelling so we can improve?",
+    "category": "cancellation"
+  },
+  {
+    "id": "004",
+    "input": {"name": "", "topic": "help"},
+    "expected_output": "Hello! I'd be happy to help. Could you tell me your name and what specific issue you're experiencing?",
+    "category": "edge_case"
+  },
+  {
+    "id": "005",
+    "input": {"name": "Diana", "topic": "billing error double charge"},
+    "expected_output": "Hello Diana, I apologize for the billing error. Let me look into the double charge and get it resolved. Could you provide the date of the charges?",
+    "category": "billing"
+  }
+]
